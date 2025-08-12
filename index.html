@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Focus — Minimal Player</title>
+<link rel="stylesheet" href="index.css" />
+<script src="index.js" defer></script>
+</head>
+<body>
+  <main class="message">
+    <div id="msg" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Focus message" spellcheck="false" data-placeholder="Type your focus here"></div>
+    <div class="hint" aria-hidden="true">Controls: click text to edit · <kbd>Space</kbd>/<kbd>P</kbd> to play/pause · <kbd>↑</kbd>/<kbd>↓</kbd> for volume</div>  </main>
+  <footer class="controls" role="region" aria-label="Player controls">
+    <button id="toggle" aria-label="Play">Play</button>
+    <label class="sr-only" for="vol">Volume</label>
+    <input id="vol" type="range" min="0" max="1" step="0.01" value="0.6" />
+  </footer>
+  <audio id="player" preload="none" crossorigin="anonymous">
+    <source src="https://fluxfm.streamabc.net/flx-chillhop-mp3-128-8581707?sABC=674s5nn9%230%2323633p23s30r6n0rn3s17qn5ooq25530%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1733253801" type="audio/mpeg" />
+  </audio>
+</body>
+</html>
